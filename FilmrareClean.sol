@@ -261,7 +261,7 @@ interface IAccessControl {
 
 /**
  * @dev Interface of the ERC165 standard, as defined in the
- * https://eips.ethereum.org/EIPS/eip-165[EIP].
+ * ]
  */
 interface IERC165 {
     /**
@@ -412,7 +412,6 @@ abstract contract AccessControl is ERC165, IAccessControl {
         _checkRole(role);
         _;
     }
-
     /**
      * @dev See {IERC165-supportsInterface}.
      */
@@ -433,7 +432,6 @@ abstract contract AccessControl is ERC165, IAccessControl {
     function _checkRole(bytes32 role) internal view virtual {
         _checkRole(role, msg.sender);
     }
-
     /**
      * @dev Revert with a standard message if `account` is missing `role`.
      */
@@ -451,7 +449,6 @@ abstract contract AccessControl is ERC165, IAccessControl {
             );
         }
     }
-
     /**
      * @dev Returns the admin role that controls `role`.
      */
@@ -491,7 +488,6 @@ abstract contract AccessControl is ERC165, IAccessControl {
             emit RoleGranted(role, account, msg.sender);
         }
     }
-
     /**
      * @dev Revokes `role` from `account`.
      */
@@ -545,7 +541,6 @@ contract ERC721 is ERC165, IERC721, IERC721Metadata {
             interfaceId == type(IERC721Metadata).interfaceId ||
             super.supportsInterface(interfaceId);
     }
-
     /**
      * @dev See {IERC721-balanceOf}.
      */
